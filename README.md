@@ -1,5 +1,9 @@
 
-For Downloading Data's click -> A Symbol- and Number-Based Prompt Decorator (SNPD) Architecture for Structured LLM Control.rar -> click View raw
+For Downloading Data's 
+
+① click -> A Symbol- and Number-Based Prompt Decorator (SNPD) Architecture for Structured LLM Control.rar -> click View raw
+② download file "lab error.rar"
+
 
 
 A Symbol- and Number-Based Prompt Decorator (SNPD) Architecture for Structured LLM Control Authors:
